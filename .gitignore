@@ -1,0 +1,32 @@
+# Binaries for the current project
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+
+# Test binaries
+*_test
+
+# Build outputs
+/bin/
+/pkg/
+
+# Dependency directories (if not using Go modules or vendoring)
+# /vendor/
+
+# IDE-specific files (e.g., VS Code, IntelliJ IDEA)
+.vscode/
+.idea/
+
+# Editor swap files
+*~
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Environment variables or sensitive files
+.env
+config.toml.local
